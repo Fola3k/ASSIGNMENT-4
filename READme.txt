@@ -1,0 +1,1 @@
+“This project computes and visualizes the theoretical Rankine cycle using Python APIs and SQL-style data handling, displaying T–s and P–v diagrams for different flow processes.”
